@@ -588,10 +588,6 @@ components/
 
 ## Troubleshooting
 
-### Port Already in Use
-
-If port 5173 is already in use, Vite will automatically try the next available port. Check the terminal output for the actual port.
-
 ### Dependencies Installation Issues
 
 If you encounter issues installing dependencies:
